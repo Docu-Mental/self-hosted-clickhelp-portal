@@ -1,0 +1,1 @@
+﻿if(!window['chsearch_data'])window['chsearch_data']={};window['chsearch_data'].title='691>1:2000,2:2000,3:2000,4:2000,5:2000';

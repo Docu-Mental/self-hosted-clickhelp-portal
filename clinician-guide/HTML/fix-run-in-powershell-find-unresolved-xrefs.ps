@@ -1,0 +1,1 @@
+Select-String -Path *.html -Pattern 'https://adymorse\.try\.clickhelp\.co[^"]*' -AllMatches | ForEach-Object { $_.Matches.Value } | Sort-Object -Unique
