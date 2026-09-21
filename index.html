@@ -47,24 +47,28 @@
     <div class="hero__content">
       <h1 class="hero__title">Plexus Medical IT Knowledge Base</h1>
 
-      <form class="hero__search" role="search" id="searchForm">
-        <svg class="hero__search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <circle cx="11" cy="11" r="7" stroke="#8a8f98" stroke-width="2"/>
-          <path d="M21 21l-4.35-4.35" stroke="#8a8f98" stroke-width="2" stroke-linecap="round"/>
+      <form class="hero__search" role="search" id="searchForm"
+            action="admin-guide/search.html" method="get">
+
+        <svg class="hero__search-icon" width="18" height="18"
+             viewBox="0 0 24 24" fill="none"
+             xmlns="http://www.w3.org/2000/svg">
+          <circle cx="11" cy="11" r="7"
+                  stroke="#8a8f98" stroke-width="2"/>
+          <path d="M21 21l-4.35-4.35"
+                stroke="#8a8f98" stroke-width="2"
+                stroke-linecap="round"/>
         </svg>
+
         <label for="siteSearch" class="visually-hidden">Search</label>
-        <input type="search" id="siteSearch" name="q" placeholder="Search" autocomplete="off">
+
+        <input type="search"
+               id="siteSearch"
+               name="query"
+               placeholder="Search"
+               autocomplete="off">
       </form>
 
-      <p class="hero__popular">
-        Popular searches:
-        <!-- TODO: point these at real search-result URLs once you know each Web Help's search query format -->
-        <a href="#">patient record</a>
-        <span aria-hidden="true">|</span>
-        <a href="#">notifications</a>
-        <span aria-hidden="true">|</span>
-        <a href="#">laboratory feed</a>
-      </p>
     </div>
   </section>
 
@@ -109,3 +113,8 @@
   <script src="script.js"></script>
 </body>
 </html>
+
+
+
+Gemini is AI and can make mistakes, including about people. Your privacy and GeminiOpens in a new window
+

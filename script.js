@@ -34,7 +34,7 @@ document.addEventListener("DOMContentLoaded", function () {
   // TODO: update this path once your real folder name is set, and swap it
   // for a cross-publication search (e.g. Pagefind) later if you want one
   // box to cover all three publications instead of just this one.
-  var SEARCH_PUBLICATION_PATH = "/careflow-clinician/search.html";
+  var SEARCH_PUBLICATION_PATH = "admin-guide/search.html";
 
   var searchForm = document.getElementById("searchForm");
   searchForm.addEventListener("submit", function (e) {
@@ -43,5 +43,14 @@ document.addEventListener("DOMContentLoaded", function () {
     if (!query) return;
     window.location.href =
       SEARCH_PUBLICATION_PATH + "?noredirect=1&q=" + encodeURIComponent(query);
+  });
+});
+
+// fix for popular searches
+document.querySelectorAll('.hero__popular a').forEach(link => {
+  link.addEventListener('click', (e) => {
+    e.preventDefault();
+    const searchTerm = link.textContent.trim();
+    window.location.href = `admin-guide/search.html#query=${encodeURIComponent(searchTerm)}`;
   });
 });

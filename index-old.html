@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plexus Medical IT Knowledge Base</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ============ TOP NAV ============ -->
+  <header class="topnav">
+    <nav class="topnav__inner">
+      <ul class="topnav__links">
+        <li><a href="index.html" class="topnav__link">Home</a></li>
+
+        <li class="dropdown">
+          <button class="topnav__link dropdown__toggle" id="releaseNotesToggle" aria-haspopup="true" aria-expanded="false">
+            Release notes
+            <svg class="dropdown__caret" width="10" height="6" viewBox="0 0 10 6" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <ul class="dropdown__menu" id="releaseNotesMenu">
+            <!-- TODO: point each href at the matching Web Help index.html -->
+            <li><a href="release-notes-v01/index.html">v 1.0</a></li>
+            <li><a href="release-notes-v02/index.html">v 2.0</a></li>
+          </ul>
+        </li>
+
+        <li><a href="/contact-support.html" class="topnav__link">Contact support</a></li>
+      </ul>
+
+      <a href="/account" class="topnav__avatar" aria-label="Account">
+        <!-- Replace with an <img> if you have a real avatar image -->
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="12" cy="8" r="4" fill="#ffffff"/>
+          <path d="M4 20c0-4.4 3.6-7 8-7s8 2.6 8 7" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </a>
+    </nav>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <!-- Background image is set in styles.css under .hero — drop your image in and update the url() there -->
+    <div class="hero__content">
+      <h1 class="hero__title">Plexus Medical IT Knowledge Base</h1>
+
+			 <form class="hero__search" role="search" id="searchForm"
+				  action="admin-guide/search.html" method="get">
+
+			  <svg class="hero__search-icon" width="18" height="18"
+				   viewBox="0 0 24 24" fill="none"
+				   xmlns="http://www.w3.org/2000/svg">
+				<circle cx="11" cy="11" r="7"
+						stroke="#8a8f98" stroke-width="2"/>
+				<path d="M21 21l-4.35-4.35"
+					  stroke="#8a8f98" stroke-width="2"
+					  stroke-linecap="round"/>
+			  </svg>
+
+			  <label for="siteSearch" class="visually-hidden">Search</label>
+
+			  <input type="search"
+					 id="siteSearch"
+					 name="q"
+					 placeholder="Search"
+					 autocomplete="off">
+			</form>
+
+      <p class="hero__popular">
+        Popular searches:
+        <!-- TODO: point these at real search-result URLs once you know each Web Help's search query format -->
+        <a href="#">patient record</a>
+        <span aria-hidden="true">|</span>
+        <a href="#">notifications</a>
+        <span aria-hidden="true">|</span>
+        <a href="#">laboratory feed</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ CARDS ============ -->
+  <main class="cards">
+    <div class="cards__row">
+
+      <a class="card" href="clinician-guide/index.html">
+        <span class="card__icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 7h13l-3-3M20 17H7l3 3" stroke="#2c6fbb" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="card__title">Plexus CareFlow<br>Clinician Guide</span>
+      </a>
+
+      <a class="card" href="admin-guide/index.html">
+        <span class="card__icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 7h13l-3-3M20 17H7l3 3" stroke="#2c6fbb" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="card__title">Plexus CareFlow<br>Supervisor Guide</span>
+      </a>
+
+    </div>
+
+    <div class="cards__row cards__row--center">
+
+      <a class="card" href="release-notes-v02/index.html">
+        <span class="card__icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 7h13l-3-3M20 17H7l3 3" stroke="#2c6fbb" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="card__title">Latest Release Notes</span>
+      </a>
+
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
