@@ -31,7 +31,7 @@
           </ul>
         </li>
 
-        <li><a href="mailto:fictional-company@com?subject=Support%20request" class="topnav__link">CONTACT SUPPORT</a></li>
+		<li><a href="mailto:fictional-company@com?subject=Support%20request" class="topnav__link" id="supportLink">CONTACT SUPPORT</a></li>
       </ul>
 
       </nav>
@@ -44,7 +44,7 @@
       <h1 class="hero__title">Plexus Medical IT Knowledge Base</h1>
 
       <form class="hero__search" role="search" id="searchForm"
-            action="admin-guide/search.html" method="get">
+            action="supervisor-guide/search.html" method="get">
 
         <svg class="hero__search-icon" width="18" height="18"
              viewBox="0 0 24 24" fill="none"
@@ -106,26 +106,40 @@
 
     <div class="cards__row cards__row--center">
 
-<a class="card" href="release-notes-v02/index.html">
-  <span class="card__icon">
-    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <g stroke="#2c6fbb" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/>
-        <circle cx="7.5" cy="7.5" r=".5" fill="#2c6fbb"/>
-      </g>
-    </svg>
-  </span>
-  <span class="card__title">Latest Release Notes</span>
-  <span class="card__subtitle">Release 2.0, October 2026</span>
-</a>
+		<a class="card" href="release-notes-v02/index.html">
+		  <span class="card__icon">
+			<svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+			  <g stroke="#2c6fbb" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+				<path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/>
+				<circle cx="7.5" cy="7.5" r=".5" fill="#2c6fbb"/>
+			  </g>
+			</svg>
+		  </span>
+		  <span class="card__title">Latest Release Notes</span>
+		  <span class="card__subtitle">Release 2.0, October 2026</span>
+		</a>
+		
+	</div>	
 
-<footer class="demo-footer">
-  <span class="demo-footer__badge">DEMO</span>
-  <span class="demo-footer__text">Demo portal for a fictional company</span>
-</footer>
+		<div class="footer-wrap">
+		  <footer class="demo-footer">
+			<span class="demo-footer__label">DEMO</span>
+			<span class="demo-footer__text">Note this is a demo portal for a fictional company</span>
+		  </footer>
+		</div>
 
-    </div>
+  
   </main>
+
+
+<dialog id="supportDialog" class="support-dialog">
+  <h2>Contact Support</h2>
+  <p>This is a demo portal for a fictional company, so there's no real support inbox.</p>
+  <p>In production, this link would open a pre-filled email to the support team.</p>
+  <form method="dialog">
+    <button class="support-dialog__close">Got it</button>
+  </form>
+</dialog>
 
   <script src="script.js"></script>
 </body>
