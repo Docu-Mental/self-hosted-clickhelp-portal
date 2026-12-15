@@ -14,6 +14,14 @@ export interface Chunk {
   content: string;
 }
 
+// A role sees its own guide plus the release notes.
+// "release-notes" alone means release notes only; no guide means everything.
+function scopeFor(guide?: Guide): string[] | undefined {
+  if (!guide) return undefined;
+  if (guide === "release-notes") return ["release-notes"];
+  return [guide, "release-notes"];
+}
+
 function toChunk(
   id: string,
   score: number | undefined,
@@ -48,17 +56,18 @@ export async function searchChunks(
   topK = 4
 ): Promise<Chunk[]> {
   const vector = await embedQuery(env, query);
+  const scope = scopeFor(guide);
   const result = await env.VECTORIZE.query(vector, {
     topK: Math.min(Math.max(topK, 1), 5),
     returnMetadata: "all",
-    ...(guide ? { filter: { guide } } : {}),
+    ...(scope ? { filter: { guide: { $in: scope } } } : {}),
   });
   return result.matches.map((m) =>
     toChunk(m.id, m.score, m.metadata as Record<string, unknown> | undefined)
   );
 }
 
-// Returns null if the id doesn't exist, or belongs to a different guide than the one allowed.
+// Returns null if the id doesn't exist, or is outside the allowed scope.
 export async function getChunk(
   env: Env,
   id: string,
@@ -67,6 +76,7 @@ export async function getChunk(
   const [vec] = await env.VECTORIZE.getByIds([id]);
   if (!vec) return null;
   const chunk = toChunk(vec.id, undefined, vec.metadata as Record<string, unknown> | undefined);
-  if (guide && chunk.guide !== guide) return null;
+  const scope = scopeFor(guide);
+  if (scope && !scope.includes(chunk.guide)) return null;
   return chunk;
 }
