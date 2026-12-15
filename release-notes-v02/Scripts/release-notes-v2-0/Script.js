@@ -22,3 +22,11 @@ function initFooter()
     }
   }
 }
+
+// Plexus assistant widget loader
+(function () {
+  var s = document.createElement('script');
+  s.src = '/widget.js';
+  s.defer = true;
+  document.head.appendChild(s);
+})();
