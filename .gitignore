@@ -2,4 +2,7 @@
 __pycache__/
 *.pyc
 *.ps1
-tree.txt
+tree.txt.dev.vars 
+.dev.vars 
+node_modules
+.wrangler

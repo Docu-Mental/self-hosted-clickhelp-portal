@@ -1,0 +1,25 @@
+{
+  "name": "self-hosted-project-repo",
+  "version": "1.0.0",
+  "description": "Plexus Medical is a fictitious medical company for which I created a documentation portal as a demonstration project.",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Docu-Mental/self-hosted-clickhelp-portal.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Docu-Mental/self-hosted-clickhelp-portal/issues"
+  },
+  "homepage": "https://github.com/Docu-Mental/self-hosted-clickhelp-portal#readme",
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "wrangler": "^4.173.1"
+  }
+}

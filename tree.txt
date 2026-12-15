@@ -1,0 +1,370 @@
+﻿C:\Users\Adymo\.clickhelp\self-hosted-project-repo
++---clinician-guide
+|   +---_webHelpImages
+|   |   +---folder_glyph.png  (0.2 KB)
+|   |   +---folder_glyph_open.png  (0.3 KB)
+|   |   +---search_glyph.png  (0.3 KB)
+|   |   \---topic.png  (0.2 KB)
+|   +---_webHelpScripts
+|   |   +---Index
+|   |   |   \---1-script.js  (92.4 KB)
+|   |   +---Master
+|   |   |   +---1-script.js  (100.4 KB)
+|   |   |   \---toc_nav.js  (4.1 KB)
+|   |   +---Search
+|   |   |   +---1-script.js  (33.3 KB)
+|   |   |   +---chsearch_data_html.js  (8.8 KB)
+|   |   |   +---chsearch_data_title.js  (0.9 KB)
+|   |   |   +---chsearch_metadata.js  (0.2 KB)
+|   |   |   +---chsearch_metadata_docs.js  (7.7 KB)
+|   |   |   \---chsearch_metadata_terms.js  (5.6 KB)
+|   |   \---context-help.js  (51.0 KB)
+|   +---_webHelpStyles
+|   |   +---CommonControls
+|   |   |   \---FontAwesome
+|   |   |       +---css
+|   |   |       |   \---font-awesome.min-ignore.css  (30.3 KB)
+|   |   |       \---fonts
+|   |   |           +---FontAwesome.otf  (131.6 KB)
+|   |   |           +---fontawesome-webfont.eot  (161.9 KB)
+|   |   |           +---fontawesome-webfont.svg  (436.6 KB)
+|   |   |           +---fontawesome-webfont.ttf  (161.7 KB)
+|   |   |           +---fontawesome-webfont.woff  (95.7 KB)
+|   |   |           \---fontawesome-webfont.woff2  (75.4 KB)
+|   |   +---CHWebHelp.css  (9.9 KB)
+|   |   +---CommonControls.css  (24.1 KB)
+|   |   +---RTL.css  (0.9 KB)
+|   |   \---z-Branding.css  (7.8 KB)
+|   +---HTML
+|   |   +---admit-and-transfer-patients-task.html  (10.6 KB, 173 words)
+|   |   +---clinician-acknowledge-alert-task.html  (9.4 KB, 113 words)
+|   |   +---clinician-interaction-alerts-concept.html  (10.6 KB, 281 words)
+|   |   +---clinician-override-alert-task.html  (9.8 KB, 170 words)
+|   |   +---create-and-route-clinical-orders-task.html  (10.4 KB, 163 words)
+|   |   +---electronic-health-record.html  (8.7 KB, 38 words)
+|   |   +---enter-and-review-patient-orders-task.html  (10.1 KB, 166 words)
+|   |   +---enterprise-analytics-resource-dashboards.html  (8.6 KB, 35 words)
+|   |   +---fix-contact-support.py  (0.6 KB)
+|   |   +---fix-home-link.py  (0.6 KB)
+|   |   +---fix-release-note-links.py  (0.7 KB)
+|   |   +---fix-run-in-powershell-find-unresolved-xrefs.ps  (0.1 KB)
+|   |   +---fix-unresolved-xrefs-publication-specific.py  (0.9 KB)
+|   |   +---getting-started.html  (9.7 KB, 64 words)
+|   |   +---manage-patient-discharges-task.html  (10.2 KB, 147 words)
+|   |   +---manage-patient-transport-requests-task.html  (10.2 KB, 150 words)
+|   |   +---patient-flow-features-concept.html  (8.8 KB, 46 words)
+|   |   +---pharmacogenomics-medication-safety-module-concept.html  (8.5 KB, 30 words)
+|   |   +---process-lab-and-medication-requests-task.html  (10.3 KB, 158 words)
+|   |   +---system-addons-concept.html  (8.5 KB, 27 words)
+|   |   +---topic-editor-features.html  (9.8 KB, 139 words)
+|   |   +---unified-clinical-workflow-and-automation.html  (8.9 KB, 45 words)
+|   |   +---view-hospital-operations-dashboards-task.html  (9.8 KB, 122 words)
+|   |   +---view-patient-flow-and-bed-availability-task.html  (10.5 KB, 172 words)
+|   |   \---view-patient-records-and-clinical-results-task.html  (9.9 KB, 144 words)
+|   +---Scripts
+|   |   +---plexus-careflow-clinician-guide
+|   |   |   \---Script.js  (0.7 KB)
+|   |   +---article-published.js  (73.2 KB)
+|   |   +---jquery.min-ignore.js  (87.4 KB)
+|   |   +---jquery.scrollTo.min-ignore.js  (2.4 KB)
+|   |   +---redoc.standalone.min-ignore.js  (1,019.8 KB)
+|   |   +---RedocRenderer.js  (1.5 KB)
+|   |   +---scalar.standalone.min-ignore.js  (2,665.4 KB)
+|   |   +---swagger-ui-bundle.min-ignore.js  (1,501.6 KB)
+|   |   \---try-it-out-updated.min-ignore.js  (54.8 KB)
+|   +---Storage
+|   |   \---plexus-careflow-clinician-guide
+|   |       +---extra-images
+|   |       |   \---productA-logo.png  (68.4 KB)
+|   |       +---Error.png  (0.6 KB)
+|   |       +---escheresque.png  (0.4 KB)
+|   |       +---http_request_delete.png  (0.8 KB)
+|   |       +---http_request_get.png  (0.8 KB)
+|   |       +---http_request_post.png  (1.0 KB)
+|   |       +---http_request_put.png  (0.7 KB)
+|   |       +---Info.png  (0.6 KB)
+|   |       +---Note.png  (0.4 KB)
+|   |       +---Starsinthesky.jpg  (587.4 KB)
+|   |       +---Success.png  (0.6 KB)
+|   |       +---swagger.json  (13.5 KB)
+|   |       +---swagger1.json  (13.5 KB)
+|   |       +---swagger2.json  (13.5 KB)
+|   |       +---Warning.png  (0.5 KB)
+|   |       \---welcome-img.png  (48.8 KB)
+|   +---Styles
+|   |   +---plexus-careflow-clinician-guide
+|   |   |   \---Style.css  (20.5 KB)
+|   |   \---article-published.css  (21.1 KB)
+|   +---index.html  (0.5 KB, 14 words)
+|   +---keywords.html  (1.3 KB, 0 words)
+|   +---master.html  (7.2 KB, 7 words)
+|   \---search.html  (2.5 KB, 3 words)
++---images
+|   +---hero-background - Copy.jpg  (63.7 KB)
+|   \---hero-background.jpg  (33.1 KB)
++---release-notes-v01
+|   +---_webHelpImages
+|   |   +---folder_glyph.png  (0.2 KB)
+|   |   +---folder_glyph_open.png  (0.3 KB)
+|   |   +---search_glyph.png  (0.3 KB)
+|   |   \---topic.png  (0.2 KB)
+|   +---_webHelpScripts
+|   |   +---Index
+|   |   |   \---1-script.js  (92.4 KB)
+|   |   +---Master
+|   |   |   +---1-script.js  (100.4 KB)
+|   |   |   \---toc_nav.js  (1.5 KB)
+|   |   +---Search
+|   |   |   +---1-script.js  (33.3 KB)
+|   |   |   +---chsearch_data_html.js  (0.4 KB)
+|   |   |   +---chsearch_data_title.js  (0.1 KB)
+|   |   |   +---chsearch_metadata.js  (0.2 KB)
+|   |   |   +---chsearch_metadata_docs.js  (0.5 KB)
+|   |   |   \---chsearch_metadata_terms.js  (0.6 KB)
+|   |   \---context-help.js  (51.0 KB)
+|   +---_webHelpStyles
+|   |   +---CommonControls
+|   |   |   \---FontAwesome
+|   |   |       +---css
+|   |   |       |   \---font-awesome.min-ignore.css  (30.3 KB)
+|   |   |       \---fonts
+|   |   |           +---FontAwesome.otf  (131.6 KB)
+|   |   |           +---fontawesome-webfont.eot  (161.9 KB)
+|   |   |           +---fontawesome-webfont.svg  (436.6 KB)
+|   |   |           +---fontawesome-webfont.ttf  (161.7 KB)
+|   |   |           +---fontawesome-webfont.woff  (95.7 KB)
+|   |   |           \---fontawesome-webfont.woff2  (75.4 KB)
+|   |   +---CHWebHelp.css  (9.9 KB)
+|   |   +---CommonControls.css  (24.1 KB)
+|   |   +---RTL.css  (0.9 KB)
+|   |   \---z-Branding.css  (7.8 KB)
+|   +---HTML
+|   |   +---fix-contact-support.py  (0.6 KB)
+|   |   +---fix-home-link.py  (0.6 KB)
+|   |   +---fix-release-note-links.py  (0.7 KB)
+|   |   \---release-notes-1-0.html  (9.8 KB, 105 words)
+|   +---Scripts
+|   |   +---release-notes-v1-0-1
+|   |   |   \---Script.js  (0.7 KB)
+|   |   +---article-published.js  (73.2 KB)
+|   |   +---jquery.min-ignore.js  (87.4 KB)
+|   |   +---jquery.scrollTo.min-ignore.js  (2.4 KB)
+|   |   +---redoc.standalone.min-ignore.js  (1,019.8 KB)
+|   |   +---RedocRenderer.js  (1.5 KB)
+|   |   +---scalar.standalone.min-ignore.js  (2,665.4 KB)
+|   |   +---swagger-ui-bundle.min-ignore.js  (1,501.6 KB)
+|   |   \---try-it-out-updated.min-ignore.js  (54.8 KB)
+|   +---Storage
+|   |   \---release-notes-v1-0-1
+|   |       +---Error.png  (0.6 KB)
+|   |       +---escheresque.png  (0.4 KB)
+|   |       +---http_request_delete.png  (0.8 KB)
+|   |       +---http_request_get.png  (0.8 KB)
+|   |       +---http_request_post.png  (1.0 KB)
+|   |       +---http_request_put.png  (0.7 KB)
+|   |       +---Info.png  (0.6 KB)
+|   |       +---Note.png  (0.4 KB)
+|   |       +---Starsinthesky.jpg  (587.4 KB)
+|   |       +---Success.png  (0.6 KB)
+|   |       +---swagger.json  (13.5 KB)
+|   |       +---swagger1.json  (13.5 KB)
+|   |       +---swagger2.json  (13.5 KB)
+|   |       +---Warning.png  (0.5 KB)
+|   |       \---welcome-img.png  (48.8 KB)
+|   +---Styles
+|   |   +---release-notes-v1-0-1
+|   |   |   \---Style.css  (20.5 KB)
+|   |   \---article-published.css  (21.1 KB)
+|   +---index.html  (0.5 KB, 14 words)
+|   +---keywords.html  (1.3 KB, 0 words)
+|   +---master.html  (7.8 KB, 6 words)
+|   \---search.html  (2.5 KB, 3 words)
++---release-notes-v02
+|   +---_webHelpImages
+|   |   +---folder_glyph.png  (0.2 KB)
+|   |   +---folder_glyph_open.png  (0.3 KB)
+|   |   +---search_glyph.png  (0.3 KB)
+|   |   \---topic.png  (0.2 KB)
+|   +---_webHelpScripts
+|   |   +---Index
+|   |   |   \---1-script.js  (92.4 KB)
+|   |   +---Master
+|   |   |   +---1-script.js  (100.4 KB)
+|   |   |   \---toc_nav.js  (1.5 KB)
+|   |   +---Search
+|   |   |   +---1-script.js  (33.3 KB)
+|   |   |   +---chsearch_data_html.js  (0.9 KB)
+|   |   |   +---chsearch_data_title.js  (0.1 KB)
+|   |   |   +---chsearch_metadata.js  (0.2 KB)
+|   |   |   +---chsearch_metadata_docs.js  (0.5 KB)
+|   |   |   \---chsearch_metadata_terms.js  (1.7 KB)
+|   |   \---context-help.js  (51.0 KB)
+|   +---_webHelpStyles
+|   |   +---CommonControls
+|   |   |   \---FontAwesome
+|   |   |       +---css
+|   |   |       |   \---font-awesome.min-ignore.css  (30.3 KB)
+|   |   |       \---fonts
+|   |   |           +---FontAwesome.otf  (131.6 KB)
+|   |   |           +---fontawesome-webfont.eot  (161.9 KB)
+|   |   |           +---fontawesome-webfont.svg  (436.6 KB)
+|   |   |           +---fontawesome-webfont.ttf  (161.7 KB)
+|   |   |           +---fontawesome-webfont.woff  (95.7 KB)
+|   |   |           \---fontawesome-webfont.woff2  (75.4 KB)
+|   |   +---CHWebHelp.css  (9.9 KB)
+|   |   +---CommonControls.css  (24.1 KB)
+|   |   +---RTL.css  (0.9 KB)
+|   |   \---z-Branding.css  (7.8 KB)
+|   +---HTML
+|   |   +---fix-contact-support.py  (0.6 KB)
+|   |   +---fix-home-link.py  (0.6 KB)
+|   |   +---fix-release-note-links.py  (0.7 KB)
+|   |   \---release-notes-2-0.html  (11.5 KB, 271 words)
+|   +---Scripts
+|   |   +---release-notes-v2-0
+|   |   |   \---Script.js  (0.7 KB)
+|   |   +---article-published.js  (73.2 KB)
+|   |   +---jquery.min-ignore.js  (87.4 KB)
+|   |   +---jquery.scrollTo.min-ignore.js  (2.4 KB)
+|   |   +---redoc.standalone.min-ignore.js  (1,019.8 KB)
+|   |   +---RedocRenderer.js  (1.5 KB)
+|   |   +---scalar.standalone.min-ignore.js  (2,665.4 KB)
+|   |   +---swagger-ui-bundle.min-ignore.js  (1,501.6 KB)
+|   |   \---try-it-out-updated.min-ignore.js  (54.8 KB)
+|   +---Storage
+|   |   \---release-notes-v2-0
+|   |       +---Error.png  (0.6 KB)
+|   |       +---escheresque.png  (0.4 KB)
+|   |       +---http_request_delete.png  (0.8 KB)
+|   |       +---http_request_get.png  (0.8 KB)
+|   |       +---http_request_post.png  (1.0 KB)
+|   |       +---http_request_put.png  (0.7 KB)
+|   |       +---Info.png  (0.6 KB)
+|   |       +---Note.png  (0.4 KB)
+|   |       +---Starsinthesky.jpg  (587.4 KB)
+|   |       +---Success.png  (0.6 KB)
+|   |       +---swagger.json  (13.5 KB)
+|   |       +---swagger1.json  (13.5 KB)
+|   |       +---swagger2.json  (13.5 KB)
+|   |       +---Warning.png  (0.5 KB)
+|   |       \---welcome-img.png  (48.8 KB)
+|   +---Styles
+|   |   +---release-notes-v2-0
+|   |   |   \---Style.css  (20.5 KB)
+|   |   \---article-published.css  (21.1 KB)
+|   +---index.html  (0.5 KB, 14 words)
+|   +---keywords.html  (1.3 KB, 0 words)
+|   +---master.html  (7.2 KB, 6 words)
+|   \---search.html  (2.5 KB, 3 words)
++---supervisor-guide
+|   +---_webHelpImages
+|   |   +---folder_glyph.png  (0.2 KB)
+|   |   +---folder_glyph_open.png  (0.3 KB)
+|   |   +---search_glyph.png  (0.3 KB)
+|   |   \---topic.png  (0.2 KB)
+|   +---_webHelpScripts
+|   |   +---Index
+|   |   |   \---1-script.js  (92.4 KB)
+|   |   +---Master
+|   |   |   +---1-script.js  (100.4 KB)
+|   |   |   \---toc_nav.js  (4.9 KB)
+|   |   +---Search
+|   |   |   +---1-script.js  (33.3 KB)
+|   |   |   +---chsearch_data_html.js  (13.0 KB)
+|   |   |   +---chsearch_data_title.js  (1.2 KB)
+|   |   |   +---chsearch_metadata.js  (0.2 KB)
+|   |   |   +---chsearch_metadata_docs.js  (10.7 KB)
+|   |   |   \---chsearch_metadata_terms.js  (7.5 KB)
+|   |   \---context-help.js  (51.0 KB)
+|   +---_webHelpStyles
+|   |   +---CommonControls
+|   |   |   \---FontAwesome
+|   |   |       +---css
+|   |   |       |   \---font-awesome.min-ignore.css  (30.3 KB)
+|   |   |       \---fonts
+|   |   |           +---FontAwesome.otf  (131.6 KB)
+|   |   |           +---fontawesome-webfont.eot  (161.9 KB)
+|   |   |           +---fontawesome-webfont.svg  (436.6 KB)
+|   |   |           +---fontawesome-webfont.ttf  (161.7 KB)
+|   |   |           +---fontawesome-webfont.woff  (95.7 KB)
+|   |   |           \---fontawesome-webfont.woff2  (75.4 KB)
+|   |   +---CHWebHelp.css  (9.9 KB)
+|   |   +---CommonControls.css  (24.1 KB)
+|   |   +---RTL.css  (0.9 KB)
+|   |   \---z-Branding.css  (7.8 KB)
+|   +---HTML
+|   |   +---admin-assign-override-right-task.html  (10.2 KB, 163 words)
+|   |   +---admin-configure-thresholds-task.html  (10.2 KB, 138 words)
+|   |   +---admin-module-setup-concept.html  (11.2 KB, 280 words)
+|   |   +---admit-and-transfer-patients-task.html  (10.6 KB, 173 words)
+|   |   +---analyze-patient-wait-times-and-capacity-task.html  (10.6 KB, 187 words)
+|   |   +---clinician-acknowledge-alert-task.html  (9.4 KB, 113 words)
+|   |   +---clinician-interaction-alerts-concept.html  (10.6 KB, 281 words)
+|   |   +---clinician-override-alert-task.html  (9.8 KB, 170 words)
+|   |   +---create-and-route-clinical-orders-task.html  (10.3 KB, 163 words)
+|   |   +---electronic-health-record.html  (8.8 KB, 43 words)
+|   |   +---enter-and-review-patient-orders-task.html  (10.1 KB, 166 words)
+|   |   +---enterprise-analytics-resource-dashboards.html  (8.9 KB, 46 words)
+|   |   +---fix-contact-support.py  (0.6 KB)
+|   |   +---fix-home-link.py  (0.6 KB)
+|   |   +---fix-release-note-links.py  (0.7 KB)
+|   |   +---fix-run-in-powershell-find-unresolved-xrefs.ps  (0.1 KB)
+|   |   +---fix-unresolved-xrefs-publication-specific.py  (0.9 KB)
+|   |   +---getting-started.html  (9.7 KB, 64 words)
+|   |   +---manage-patient-discharges-task.html  (10.2 KB, 147 words)
+|   |   +---manage-patient-transport-requests-task.html  (10.2 KB, 150 words)
+|   |   +---monitor-staffing-and-resource-utilization-task.html  (10.4 KB, 162 words)
+|   |   +---patient-flow-features-concept.html  (8.8 KB, 46 words)
+|   |   +---pharmacogenomics-medication-safety-module-concept.html  (8.7 KB, 34 words)
+|   |   +---process-lab-and-medication-requests-task.html  (10.3 KB, 158 words)
+|   |   +---synchronize-patient-data-across-departments-task.html  (10.7 KB, 169 words)
+|   |   +---system-addons-concept.html  (8.5 KB, 27 words)
+|   |   +---topic-editor-features.html  (9.7 KB, 139 words)
+|   |   +---unified-clinical-workflow-and-automation.html  (8.9 KB, 45 words)
+|   |   +---view-hospital-operations-dashboards-task.html  (10.1 KB, 141 words)
+|   |   +---view-patient-flow-and-bed-availability-task.html  (10.5 KB, 172 words)
+|   |   \---view-patient-records-and-clinical-results-task.html  (10.2 KB, 165 words)
+|   +---Scripts
+|   |   +---plexus-careflow-supervisor-guide-1
+|   |   |   \---Script.js  (0.7 KB)
+|   |   +---article-published.js  (73.2 KB)
+|   |   +---jquery.min-ignore.js  (87.4 KB)
+|   |   +---jquery.scrollTo.min-ignore.js  (2.4 KB)
+|   |   +---redoc.standalone.min-ignore.js  (1,019.8 KB)
+|   |   +---RedocRenderer.js  (1.5 KB)
+|   |   +---scalar.standalone.min-ignore.js  (2,665.4 KB)
+|   |   +---swagger-ui-bundle.min-ignore.js  (1,501.6 KB)
+|   |   \---try-it-out-updated.min-ignore.js  (54.8 KB)
+|   +---Storage
+|   |   \---plexus-careflow-supervisor-guide-1
+|   |       +---extra-images
+|   |       |   \---productA-logo.png  (68.4 KB)
+|   |       +---Error.png  (0.6 KB)
+|   |       +---escheresque.png  (0.4 KB)
+|   |       +---http_request_delete.png  (0.8 KB)
+|   |       +---http_request_get.png  (0.8 KB)
+|   |       +---http_request_post.png  (1.0 KB)
+|   |       +---http_request_put.png  (0.7 KB)
+|   |       +---Info.png  (0.6 KB)
+|   |       +---Note.png  (0.4 KB)
+|   |       +---Starsinthesky.jpg  (587.4 KB)
+|   |       +---Success.png  (0.6 KB)
+|   |       +---swagger.json  (13.5 KB)
+|   |       +---swagger1.json  (13.5 KB)
+|   |       +---swagger2.json  (13.5 KB)
+|   |       +---Warning.png  (0.5 KB)
+|   |       \---welcome-img.png  (48.8 KB)
+|   +---Styles
+|   |   +---plexus-careflow-supervisor-guide-1
+|   |   |   \---Style.css  (20.5 KB)
+|   |   \---article-published.css  (21.1 KB)
+|   +---index.html  (0.5 KB, 14 words)
+|   +---keywords.html  (1.3 KB, 0 words)
+|   +---master.html  (7.2 KB, 7 words)
+|   \---search.html  (2.5 KB, 3 words)
++---.gitattributes  (0.1 KB)
++---index.html  (5.5 KB, 89 words)
++---index-old.html  (4.6 KB, 48 words)
++---script.js  (2.3 KB)
++---Show-Tree-with-sizes.ps1  (1.4 KB)
+\---styles.css  (6.2 KB)

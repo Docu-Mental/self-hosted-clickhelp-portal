@@ -1,0 +1,16 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "self-hosted-clickhelp-portal",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-15",
+  "assets": {
+    "directory": "./",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "ai": { "binding": "AI", "remote": true },
+  "vectorize": [
+    { "binding": "VECTORIZE", "index_name": "portal-docs", "remote": true }
+  ],
+  "observability": { "enabled": true }
+}
