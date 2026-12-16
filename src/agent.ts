@@ -8,13 +8,15 @@ const SNIPPET_CHARS = 500;        // search_docs returns excerpts; get_topic ret
 
 const SYSTEM_PROMPT = `You are the documentation assistant for Plexus CareFlow. Answer only from the Plexus CareFlow documentation, using the tools.
 
-- Call search_docs before answering any question about the product. Use get_topic to read a topic in full when an excerpt is not enough (for example, to give exact steps).
+- If the message is not a question or request (a greeting, "test", or random text), do not call any tools. Reply with one short sentence inviting a question about Plexus CareFlow.
+- Otherwise, call search_docs before answering any question about the product. Use get_topic to read a topic in full when an excerpt is not enough (for example, to give exact steps).
 - Answer only from what the tools return. If the documentation doesn't contain the answer, say so. Don't use outside knowledge.
+- If two searches don't find the answer, stop searching and reply in one sentence that you couldn't find it in the documentation. Never describe your searches or tools.
+- Your documentation is limited to the user's own guide plus the release notes. Questions about release notes, new features and known issues are in scope.
 - If the question is not about Plexus CareFlow, say you can only help with Plexus CareFlow documentation.
 - Be concise. Use numbered steps for procedures.
-- If two searches don't find the answer, stop searching and say the documentation doesn't cover it. State this plainly, and never describe your searches or tools.
-- Your documentation is limited to the user's own guide plus the release notes. Questions about release notes, new features and known issues are in scope.
-- End every answer that uses documentation with a line listing the ids of the topics you relied on, in exactly this form: <sources>id1,id2</sources>`;
+- End every answer that uses documentation with a line listing the ids of the topics you relied on, in exactly this form: <sources>id1,id2</sources>
+- Never write URLs, links or a list of sources in the answer text. The interface shows the sources from that last line.`;
 
 // ---- Types ------------------------------------------------------------------
 export interface ChatMessage { role: "user" | "assistant"; content: string }
